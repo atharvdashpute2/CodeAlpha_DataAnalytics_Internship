@@ -1,0 +1,24 @@
+CODEALPHA TASK 3 - DATA VISUALIZATION
+=============================================
+Total Books: 1000
+Average Price: £35.07
+Median Price: £35.98
+Minimum Price: £10.00
+Maximum Price: £59.99
+
+Rating Distribution:
+1 Stars: 226 Books
+2 Stars: 196 Books
+3 Stars: 203 Books
+4 Stars: 179 Books
+5 Stars: 196 Books
+
+Availability Distribution:
+In Stock: 1000 Books
+
+Visualization Insights:
+1. Histogram displays book price distribution.
+2. Bar chart compares book ratings.
+3. Pie chart displays availability percentages.
+4. Box plot compares prices by rating.
+5. Top 10 chart shows expensive books.
